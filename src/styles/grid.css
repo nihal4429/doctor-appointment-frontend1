@@ -1,0 +1,29 @@
+/* Custom Grid Template Columns */
+:root {
+  --grid-cols-auto: repeat(auto-fill, minmax(200px, 1fr));
+  --grid-cols-auto-fit: repeat(auto-fit, minmax(250px, 1fr));
+  --grid-cols-masonry: repeat(auto-fill, minmax(180px, 1fr));
+  --grid-cols-sidebar: 200px 1fr;
+  --grid-cols-header: 1fr auto auto;
+}
+
+/* Utility classes for grid */
+.grid-cols-auto {
+  grid-template-columns: var(--grid-cols-auto);
+}
+
+.grid-cols-auto-fit {
+  grid-template-columns: var(--grid-cols-auto-fit);
+}
+
+.grid-cols-masonry {
+  grid-template-columns: var(--grid-cols-masonry);
+}
+
+.grid-cols-sidebar {
+  grid-template-columns: var(--grid-cols-sidebar);
+}
+
+.grid-cols-header {
+  grid-template-columns: var(--grid-cols-header);
+}
